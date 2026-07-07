@@ -1,7 +1,7 @@
 # UCOM Decoder
 
 > [!IMPORTANT]
-> The materials in this repository are relevant to the ucoming NavSuite 3.15 release (UCOM Version 1).
+> The materials in this repository are relevant to the NavSuite 3.15 release (UCOM Version 1).
 
 This repository contains the code to build and install the UCOM Decoder Library, 
 as well as an example tool which can convert UCOM data from UDP stream or file 
