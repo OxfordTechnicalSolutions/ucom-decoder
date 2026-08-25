@@ -15,7 +15,7 @@
 */
 #include "duration.hpp"
 
-// @brief A simple class to faciliate monitoring elapsed time intervals
+// @brief A simple class to facilitate monitoring elapsed time intervals
 Duration::Duration(uint32_t seconds) :
 	_duration_ms(seconds * 1000)
 {

@@ -4,7 +4,7 @@ run_tests.bat (Windows)
 
 run_tests.sh (Linux)
 
-The automated unit tests run on the Python bindings to simulataneously test the bindings and the underlying (bound) C++ code.
+The automated unit tests run on the Python bindings to simultaneously test the bindings and the underlying (bound) C++ code.
 
 There is also a test of the overall (C++) decoder functionality using automatically-generated UCOM data. A range of known values are encoded into UCOM packets. These packets are then decoded (using ucom_to_csv) and the extracted values are compared with the original values.
 
